@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hey there! I'm Mattia 👋
 
-<!--
-**mattbrandi/mattbrandi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌱 I'm currently
+A Master's Student in Computer Science and Engineering @ Politecnico di Milano
 
-Here are some ideas to get you started:
+🔍 **I'm interested in**
+- Architecting **Distributed Systems** and **Event-Driven Cloud** infrastructures that stay reliable at scale
+- Building **Streaming data pipelines** that process real-time events - Kafka, Spark Structured Streaming, complex event processing (CEP/DSMS)
+- Bridging the gap between **Deep Tech and concrete business solutions**, building event-driven backends that can scale into real-world products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Languages
+Python · Java · Kafka · C/C++ · SQL
+
+**🎙️Fun Fact** I've enjoyed doing stand-up comedy.
+
+### Connect with me: [LinkedIn](https://www.linkedin.com/in/mattia-brandi-86b810273)
+
